@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "mocha"
   },
   "repository": {
     "type": "git",
@@ -18,8 +18,8 @@
     "url": "https://github.com/rcdrodrigues/gerenciar-usuarios/issues"
   },
   "homepage": "https://github.com/rcdrodrigues/gerenciar-usuarios#readme",
-  "dependencies": {
-    "chai": "^4.3.10",
+  "devDependencies": {
+    "chai": "^6.0.1",
     "mocha": "^11.7.2"
   }
 }
